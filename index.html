@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Artiklar</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #ffffff;
+    --fg: #1a1a1a;
+    --muted: #666666;
+    --border: #e0e0e0;
+    --accent: #0b5fff;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #14161a;
+      --fg: #e8e8e8;
+      --muted: #9a9a9a;
+      --border: #2c2f36;
+      --accent: #6fa8ff;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 2rem 1rem;
+    background: var(--bg);
+    color: var(--fg);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    line-height: 1.5;
+  }
+  main {
+    max-width: 720px;
+    margin: 0 auto;
+  }
+  h1 {
+    font-size: 1.5rem;
+    margin-bottom: 1.5rem;
+  }
+  ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  li {
+    padding: 1rem 0;
+    border-bottom: 1px solid var(--border);
+  }
+  li:first-child {
+    border-top: 1px solid var(--border);
+  }
+  a {
+    color: var(--accent);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1.05rem;
+  }
+  a:hover {
+    text-decoration: underline;
+  }
+  p {
+    margin: 0.35rem 0 0;
+    color: var(--muted);
+    font-size: 0.95rem;
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>Artiklar</h1>
+  <ul>
+    <li>
+      <a href="Robyn - Ska jag bli en talesperson för IVF nu - Dagens ETC.html">Robyn: &rdquo;Ska jag bli en talesperson för IVF nu?&rdquo;</a>
+      <p>Andres Lokko träffar Robyn och pratar om livet, musiken och varför hon har blivit &rdquo;egoistiskt tyst&rdquo; om politik. — Dagens ETC</p>
+    </li>
+  </ul>
+</main>
+</body>
+</html>
